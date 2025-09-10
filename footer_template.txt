@@ -1,0 +1,107 @@
+        <!-- Footer -->
+        <footer id="site-footer" class="site-footer footer-v1">
+          <div class="container">
+            <div class="main-footer">
+              <div class="row">
+                <div class="col-lg-4 col-md-6 col-sm-6 mb-4 mb-lg-0">
+                  <div class="footer-widget">
+                    <div class="site-logo footer-logo">
+                      <a href="#"
+                        ><img src="images/logo-white.png" alt="Aikonet"
+                      /></a>
+                    </div>
+                    <p>
+                      Expert digital marketing solutions by AIKONET. We help
+                      businesses grow through strategic SEO, content marketing,
+                      and innovative digital strategies in Morocco and beyond.
+                    </p>
+                    <div class="footer-social list-social">
+                      <ul>
+                        <li>
+                          <a href="#" target="_self"
+                            ><i class="fab fa-facebook-f"></i
+                          ></a>
+                        </li>
+                        <li>
+                          <a href="#" target="_self"
+                            ><i class="fab fa-twitter"></i
+                          ></a>
+                        </li>
+                        <li>
+                          <a href="#" target="_self"
+                            ><i class="fab fa-linkedin-in"></i
+                          ></a>
+                        </li>
+                        <li>
+                          <a href="#" target="_self"
+                            ><i class="fab fa-instagram"></i
+                          ></a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-6 mb-4 mb-lg-0">
+                  <div class="footer-widget widget_nav_menu">
+                    <h6>Contact Info</h6>
+                    <div class="textwidget">
+                      <div class="footer-info">
+                        <i class="flaticon-placeholder"></i>
+                        <div class="info-text">
+                          <span>Address:</span>
+                          Marrakech, Morocco
+                        </div>
+                      </div>
+                      <div class="footer-info">
+                        <i class="flaticon-phone-1"></i>
+                        <div class="info-text">
+                          <span>Phone:</span>
+                          +212 6 XX XX XX XX
+                        </div>
+                      </div>
+                      <div class="footer-info">
+                        <i class="flaticon-envelope"></i>
+                        <div class="info-text">
+                          <span>Email:</span>
+                          contact@aikonet.ma
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-6 mb-4 mb-lg-0">
+                  <div class="footer-widget">
+                    <h6>Our Services</h6>
+                    <ul class="footer-list">
+                      <li><a href="search-engine-optimization.html">SEO Services</a></li>
+                      <li><a href="content-marketing.html">Content Marketing</a></li>
+                      <li><a href="social-media.html">Social Media Marketing</a></li>
+                      <li><a href="web-development.html">Web Development</a></li>
+                      <li><a href="app-development.html">App Development</a></li>
+                      <li><a href="ppc-management.html">PPC Management</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <div class="container">
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="copyright">
+                    <p>
+                      Copyright © 2024 AIKONET. All Rights Reserved.
+                    </p>
+                  </div>
+                </div>
+                <div class="col-md-6 text-end">
+                  <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </footer>

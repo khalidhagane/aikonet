@@ -1,0 +1,139 @@
+        <header id="site-header" class="site-header header-style-3 header-overlay sticky-header">
+        <!-- Top bar start -->
+        <div class="header-topbar">
+          <div class="octf-area-wrap">
+            <div class="container">
+              <!-- contact info -->
+              <ul class="topbar-info clearfix">
+                <li><i class="flaticon-placeholder"></i> Marrakech</li>
+                <li><i class="flaticon-envelope"></i> contact@aikonet.ma</li>
+              </ul>
+              <!-- contact info close -->
+            </div>
+          </div>
+        </div>
+        <!-- Top bar close -->
+
+        <!-- Main header start -->
+        <div class="octf-main-header">
+          <div class="octf-area-wrap">
+            <div class="container octf-mainbar-container">
+              <div class="octf-mainbar">
+                <div class="octf-mainbar-row octf-row">
+                  <div class="octf-col">
+                    <div id="site-logo" class="site-logo">
+                      <a href="index.html">
+                        <img
+                          class="logo-static"
+                          src="images/logo.png"
+                          alt="Aikonet"
+                        />
+                        <img
+                          class="logo-scroll"
+                          src="images/logo-white.png"
+                          alt="Aikonet"
+                        />
+                      </a>
+                    </div>
+                  </div>
+                  <div class="octf-col">
+                    <nav id="site-navigation" class="main-navigation">
+                      <ul id="primary-menu" class="menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li class="menu-item-has-children">
+                          <a href="#">Services</a>
+                          <ul class="sub-menu">
+                            <li>
+                              <a href="content-marketing.html"
+                                >Content Marketing</a
+                              >
+                            </li>
+                            <li>
+                              <a href="app-development.html">App Development</a>
+                            </li>
+                            <li>
+                              <a href="search-engine-optimization.html"
+                                >Search Engine Optimization</a
+                              >
+                            </li>
+                            <li>
+                              <a href="web-development.html">Web Development</a>
+                            </li>
+                            <li>
+                              <a href="ppc-management.html">PPC Management</a>
+                            </li>
+                            <li>
+                              <a href="social-media.html"
+                                >Social Media Marketing</a
+                              >
+                            </li>
+                          </ul>
+                        </li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact-us.html">Contacts</a></li>
+                      </ul>
+                    </nav>
+                    <!-- #site-navigation -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Main header close -->
+
+        <!-- Header mobile open -->
+        <div class="header_mobile">
+          <div class="container">
+            <div class="mlogo_wrapper clearfix">
+              <div class="mobile_logo">
+                <a href="index.html"
+                  ><img
+                    src="images/logo.png"
+                    alt="Aikonet"
+                    data-lazy-src="images/logo.png"
+                  />
+                  <noscript><img src="images/logo.png" alt="Aikonet" /></noscript>
+                </a>
+              </div>
+
+              <div id="mmenu_toggle">
+                <button></button>
+              </div>
+            </div>
+            <div class="mmenu_wrapper">
+              <div class="mobile_nav">
+                <ul id="menu-main-menu" class="mobile_mainmenu">
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about-us.html">About Us</a></li>
+                  <li class="menu-item-has-children">
+                    <a href="#">Services</a>
+                    <ul class="sub-menu">
+                      <li>
+                        <a href="content-marketing.html">Content Marketing</a>
+                      </li>
+                      <li>
+                        <a href="app-development.html">App Development</a>
+                      </li>
+                      <li>
+                        <a href="search-engine-optimization.html"
+                          >Search Engine Optimization</a
+                        >
+                      </li>
+                      <li><a href="web-development.html">Web Development</a></li>
+                      <li><a href="ppc-management.html">PPC Management</a></li>
+                      <li>
+                        <a href="social-media.html">Social Media Marketing</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li><a href="blog.html">Blog</a></li>
+                  <li><a href="contact-us.html">Contacts</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Header mobile close -->
+        </header>

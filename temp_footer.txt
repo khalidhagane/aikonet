@@ -1,0 +1,136 @@
+        <!-- Footer start -->
+        <footer id="site-footer" class="site-footer">
+            <div class="main-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="widget widget-about">
+                                <img
+                                    src="images/logo-white.png"
+                                    alt="Aikonet"
+                                    class="footer-logo"
+                                />
+                                <div class="widget-about-content">
+                                    <p>
+                                        AIKONET est votre partenaire de confiance pour les
+                                        solutions numériques innovantes. Nous transformons vos
+                                        idées en réalité digitale avec expertise et créativité.
+                                    </p>
+                                    <div class="widget-about-social">
+                                        <ul class="social-list">
+                                            <li>
+                                                <a
+                                                    href="https://facebook.com/aikonet"
+                                                    target="_blank"
+                                                    ><i class="fab fa-facebook-f"></i
+                                                ></a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="https://twitter.com/aikonet"
+                                                    target="_blank"
+                                                    ><i class="fab fa-twitter"></i
+                                                ></a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="https://linkedin.com/company/aikonet"
+                                                    target="_blank"
+                                                    ><i class="fab fa-linkedin-in"></i
+                                                ></a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    href="https://instagram.com/aikonet"
+                                                    target="_blank"
+                                                    ><i class="fab fa-instagram"></i
+                                                ></a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="widget widget-contact">
+                                <h5 class="widget-title">Contact Info</h5>
+                                <div class="widget-contact-content">
+                                    <ul>
+                                        <li>
+                                            <i class="flaticon-placeholder"></i>
+                                            Marrakech, Morocco
+                                        </li>
+                                        <li>
+                                            <i class="flaticon-phone-call"></i>
+                                            <a href="tel:+212612345678">+212 6 12 34 56 78</a>
+                                        </li>
+                                        <li>
+                                            <i class="flaticon-envelope"></i>
+                                            <a href="mailto:contact@aikonet.ma"
+                                                >contact@aikonet.ma</a
+                                            >
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="widget widget-links">
+                                <h5 class="widget-title">Nos Services</h5>
+                                <div class="widget-links-content">
+                                    <ul>
+                                        <li><a href="content-marketing.html">Content Marketing</a></li>
+                                        <li><a href="web-development.html">Développement Web</a></li>
+                                        <li><a href="app-development.html">Développement d'Apps</a></li>
+                                        <li><a href="search-engine-optimization.html">SEO</a></li>
+                                        <li><a href="ppc-management.html">Gestion PPC</a></li>
+                                        <li><a href="social-media.html">Social Media</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-sm-6">
+                            <div class="widget widget-subscribe">
+                                <h5 class="widget-title">Newsletter</h5>
+                                <div class="widget-subscribe-content">
+                                    <p>
+                                        Restez informé de nos dernières actualités et
+                                        innovations.
+                                    </p>
+                                    <form id="mc-form" class="mc-form" novalidate="true">
+                                        <input
+                                            type="email"
+                                            name="EMAIL"
+                                            placeholder="Votre adresse email"
+                                            required=""
+                                        />
+                                        <button type="submit">S'abonner</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="footer-bottom-content">
+                                <div class="footer-bottom-content-copy">
+                                    <p>© 2024 AIKONET. Tous droits réservés.</p>
+                                </div>
+                                <div class="footer-bottom-content-menu">
+                                    <ul>
+                                        <li><a href="about-us.html">À propos</a></li>
+                                        <li><a href="contact-us.html">Contact</a></li>
+                                        <li><a href="#">Politique de confidentialité</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Footer close -->
